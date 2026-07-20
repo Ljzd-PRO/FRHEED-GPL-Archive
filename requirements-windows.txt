@@ -1,0 +1,37 @@
+# Tested with Python 3.13.13 on Windows. The release pidng wheel is cp313-only,
+# so Windows HikRobot installs must use Python 3.13.
+# HikRobot PoE support requires HikRobot MVS runtime libraries on PATH.
+# pidng 4.0.9 has no upstream Windows wheel on PyPI, but process_raw requires it
+# through hik-camera. Use the Ljzd-PRO/PiDNG release wheel so Windows installs do
+# not need Microsoft C++ Build Tools just to compile pidng.
+
+--only-binary pidng
+
+colormap==1.1.0
+hik-camera==0.2.15
+loguru==0.7.2
+matplotlib==3.10.9
+numpy==2.4.4
+opencv-python==4.13.0.92
+pathvalidate==3.3.1
+pillow==12.2.0
+pidng @ https://github.com/Ljzd-PRO/PiDNG/releases/download/v4.0.9/pidng-4.0.9-cp313-cp313-win_amd64.whl
+pypylon==26.4.1
+PyQt6==6.11.0
+PyQt6-Qt6==6.11.0
+PyQt6-sip==13.11.1
+PyQt6-Fluent-Widgets==1.11.2
+PyQt6-Frameless-Window==0.8.1
+QtPy==2.4.3
+qimage2ndarray==1.10.0
+scipy==1.17.1
+superqt==0.8.2
+vispy==0.16.1
+winrt-runtime==3.2.1
+winrt-Windows.Data.Xml.Dom==3.2.1
+winrt-Windows.UI.Notifications==3.2.1
+
+# Packaging with scripts/package_nuitka_py313.ps1
+Nuitka==4.1
+ordered-set==4.1.0
+zstandard==0.25.0

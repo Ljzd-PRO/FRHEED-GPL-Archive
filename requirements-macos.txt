@@ -1,0 +1,35 @@
+# Tested with Python 3.13.13 on macOS.
+# HikRobot PoE support on macOS requires a Rosetta x86_64 Python runtime
+# together with the x86_64 HikRobot MVS SDK installed at /Library/MVS_SDK.
+# pidng is pulled through hik-camera -> process_raw. Use the Ljzd-PRO/PiDNG
+# release wheel for the supported Rosetta Python 3.13 x86_64 environment.
+
+colormap==1.1.0
+hik-camera==0.2.15 ; platform_machine == "x86_64"
+loguru==0.7.2
+matplotlib==3.10.9
+numpy==2.4.4
+opencv-python==4.13.0.92
+pathvalidate==3.3.1
+pillow==12.2.0
+pidng @ https://github.com/Ljzd-PRO/PiDNG/releases/download/v4.0.9/pidng-4.0.9-cp313-cp313-macosx_10_13_x86_64.whl ; platform_machine == "x86_64" and python_version >= "3.13" and python_version < "3.14"
+packaging>=25.0,<27.0
+pypylon==26.4.1
+PyQt6==6.11.0
+PyQt6-Qt6==6.11.0
+PyQt6-sip==13.11.1
+PyQt6-Fluent-Widgets==1.11.2
+PyQt6-Frameless-Window==0.8.1
+pyobjc-core==12.2.1
+pyobjc-framework-Cocoa==12.2.1
+pyobjc-framework-UserNotifications==12.2.1
+QtPy==2.4.3
+qimage2ndarray==1.10.0
+scipy==1.17.1
+superqt==0.8.2
+vispy==0.16.1
+
+# Packaging with scripts/package_nuitka_macos.sh
+Nuitka==4.1
+ordered-set==4.1.0
+zstandard==0.25.0

@@ -1,0 +1,15 @@
+FRHEED for Windows
+==================
+
+FRHEED is a real-time Reflection High Energy Electron Diffraction (RHEED)
+analysis application.
+
+Supported systems: Windows 10 version 1809 or later and Windows 11 on AMD64.
+
+HikRobot PoE and USB industrial cameras require the HikRobot MVS SDK/runtime
+to be installed separately. The installer does not redistribute the vendor SDK.
+
+Application preferences are stored under %APPDATA%\FRHEED. Logs are stored
+under %LOCALAPPDATA%\FRHEED\logs. Experimental data is stored in the directory
+selected by the user and defaults to Documents\FRHEED. Uninstalling FRHEED does
+not remove preferences, logs, or experimental data.

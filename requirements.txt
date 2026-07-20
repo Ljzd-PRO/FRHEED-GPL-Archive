@@ -1,0 +1,12 @@
+# FRHEED uses platform-specific requirement files.
+#
+# macOS:
+#   pip install -r requirements-macos.txt
+#   uv pip install -r requirements-macos.txt
+#
+# Windows:
+#   pip install -r requirements-windows.txt
+#   uv pip install -r requirements-windows.txt
+#
+# The platform files intentionally duplicate pins so macOS and Windows can
+# diverge safely when camera SDK wheels or packaging tools differ.

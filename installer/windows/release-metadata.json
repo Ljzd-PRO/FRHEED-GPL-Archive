@@ -1,0 +1,11 @@
+{
+  "product_name": "FRHEED",
+  "publisher": "Ljzd-PRO",
+  "description": "Real-time Reflection High Energy Electron Diffraction (RHEED) analysis application",
+  "homepage_url": "https://github.com/Ljzd-PRO/FRHEED",
+  "support_url": "https://github.com/Ljzd-PRO/FRHEED/issues",
+  "updates_url": "https://github.com/Ljzd-PRO/FRHEED/releases",
+  "app_id": "73B627BF-60CF-5D77-9BAC-9E4549BDFF06",
+  "app_user_model_id": "FRHEED.FRHEED.FRHEED.FRHEED",
+  "copyright": "Copyright (C) 2026 Ljzd-PRO and FRHEED contributors"
+}

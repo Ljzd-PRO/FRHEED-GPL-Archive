@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Vector reconstruction of the approved updated FRHEED icon.ico artwork. -->
+  <circle cx="512" cy="512" r="500" fill="#202020"/>
+  <circle cx="512" cy="512" r="432" fill="#FFFDF4"/>
+  <rect x="258" y="278" width="108" height="478" rx="54" fill="#008F05"/>
+  <rect x="458" y="186" width="108" height="654" rx="54" fill="#008F05"/>
+  <rect x="658" y="278" width="108" height="478" rx="54" fill="#008F05"/>
+</svg>
